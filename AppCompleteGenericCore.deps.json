@@ -5396,7 +5396,7 @@
         "runtime": {
           "Eco.ModelLayer.netstandard.dll": {
             "assemblyVersion": "7.2.0.0",
-            "fileVersion": "7.2.0.17793"
+            "fileVersion": "7.2.0.17795"
           }
         }
       },
@@ -5412,7 +5412,7 @@
         "runtime": {
           "Eco.Modlr.ExtendedModelLayer.netstandard.dll": {
             "assemblyVersion": "7.2.0.0",
-            "fileVersion": "7.2.0.17793"
+            "fileVersion": "7.2.0.17795"
           }
         }
       },
@@ -5429,7 +5429,7 @@
         "runtime": {
           "Eco.Modlr.ModelEditor.NoUI.netstandard.dll": {
             "assemblyVersion": "7.2.0.0",
-            "fileVersion": "7.2.0.17793"
+            "fileVersion": "7.2.0.17795"
           }
         }
       },
@@ -5458,8 +5458,8 @@
         },
         "runtime": {
           "MDriven.ASPNETIdentity.core.dll": {
-            "assemblyVersion": "7.2.0.17793",
-            "fileVersion": "7.2.0.17793"
+            "assemblyVersion": "7.2.0.17795",
+            "fileVersion": "7.2.0.17795"
           }
         }
       },
@@ -5485,8 +5485,8 @@
         },
         "runtime": {
           "MDriven.Handles.netStandard.dll": {
-            "assemblyVersion": "7.2.0.17793",
-            "fileVersion": "7.2.0.17793"
+            "assemblyVersion": "7.2.0.17795",
+            "fileVersion": "7.2.0.17795"
           }
         }
       },
@@ -5498,8 +5498,8 @@
         },
         "runtime": {
           "MDriven.Interfaces.netStandard.dll": {
-            "assemblyVersion": "7.2.0.17793",
-            "fileVersion": "7.2.0.17793"
+            "assemblyVersion": "7.2.0.17795",
+            "fileVersion": "7.2.0.17795"
           }
         }
       },
@@ -5517,8 +5517,8 @@
         },
         "runtime": {
           "MDriven.LinqExtender.netStandard.dll": {
-            "assemblyVersion": "7.2.0.17793",
-            "fileVersion": "7.2.0.17793"
+            "assemblyVersion": "7.2.0.17795",
+            "fileVersion": "7.2.0.17795"
           }
         }
       },
@@ -5548,8 +5548,8 @@
         },
         "runtime": {
           "MDriven.MVC.Core.dll": {
-            "assemblyVersion": "7.2.0.17793",
-            "fileVersion": "7.2.0.17793"
+            "assemblyVersion": "7.2.0.17795",
+            "fileVersion": "7.2.0.17795"
           }
         }
       },
@@ -5564,8 +5564,8 @@
         },
         "runtime": {
           "MDriven.Net.Http.netStandard.dll": {
-            "assemblyVersion": "7.2.0.17793",
-            "fileVersion": "7.2.0.17793"
+            "assemblyVersion": "7.2.0.17795",
+            "fileVersion": "7.2.0.17795"
           }
         }
       },
@@ -5579,8 +5579,8 @@
         },
         "runtime": {
           "MDriven.Persistence.MySQL.NetStandard.dll": {
-            "assemblyVersion": "7.2.0.17793",
-            "fileVersion": "7.2.0.17793"
+            "assemblyVersion": "7.2.0.17795",
+            "fileVersion": "7.2.0.17795"
           }
         }
       },
@@ -5593,8 +5593,8 @@
         },
         "runtime": {
           "MDriven.Persistence.NetStandard.dll": {
-            "assemblyVersion": "7.2.0.17793",
-            "fileVersion": "7.2.0.17793"
+            "assemblyVersion": "7.2.0.17795",
+            "fileVersion": "7.2.0.17795"
           }
         }
       },
@@ -5624,8 +5624,8 @@
         },
         "runtime": {
           "MDriven.Persistence.SQLite.NetStandard.dll": {
-            "assemblyVersion": "7.2.0.17793",
-            "fileVersion": "7.2.0.17793"
+            "assemblyVersion": "7.2.0.17795",
+            "fileVersion": "7.2.0.17795"
           }
         }
       },
@@ -5644,8 +5644,8 @@
         },
         "runtime": {
           "MDriven.Persistence.SqlServer.netStandard.dll": {
-            "assemblyVersion": "7.2.0.17793",
-            "fileVersion": "7.2.0.17793"
+            "assemblyVersion": "7.2.0.17795",
+            "fileVersion": "7.2.0.17795"
           }
         }
       },
@@ -5659,8 +5659,8 @@
         },
         "runtime": {
           "MDriven.Persistence.VistaDB.netstandard.dll": {
-            "assemblyVersion": "7.2.0.17793",
-            "fileVersion": "7.2.0.17793"
+            "assemblyVersion": "7.2.0.17795",
+            "fileVersion": "7.2.0.17795"
           }
         }
       },
@@ -5676,16 +5676,16 @@
         },
         "runtime": {
           "MDriven.Persistence.WebApi.Core.dll": {
-            "assemblyVersion": "7.2.0.17793",
-            "fileVersion": "7.2.0.17793"
+            "assemblyVersion": "7.2.0.17795",
+            "fileVersion": "7.2.0.17795"
           }
         }
       },
       "MDriven.SharedInterfaces.WebAssembly/1.0.0": {
         "runtime": {
           "MDriven.SharedInterfaces.WebAssembly.dll": {
-            "assemblyVersion": "7.2.0.17793",
-            "fileVersion": "7.2.0.17793"
+            "assemblyVersion": "7.2.0.17795",
+            "fileVersion": "7.2.0.17795"
           }
         }
       },
@@ -5701,7 +5701,7 @@
         "runtime": {
           "Modlr.Plugins.core.dll": {
             "assemblyVersion": "7.2.0.0",
-            "fileVersion": "7.2.0.17793"
+            "fileVersion": "7.2.0.17795"
           }
         }
       },
